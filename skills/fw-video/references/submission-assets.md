@@ -1,21 +1,21 @@
 # 五个平台的投稿材料
 
-下表按创作者实际使用的投稿入口整理。YouTube 条目核对于 2026-11-30，其余条目核对于 2026-11-28。交付时按设备和账号能看到的功能复核对应来源。比例是展示或裁切约束，示例像素尺寸是制作选择。
+下表按创作者实际使用的投稿入口整理。小红书条目核对于 2026-12-02，YouTube 条目核对于 2026-11-30，其余条目核对于 2026-11-28。交付时按设备和账号能看到的功能复核对应来源。
 
 | 投稿入口 | 成片与可粘贴字段 | 封面要交什么、在哪里用 |
 | --- | --- | --- |
 | B 站创作中心，普通横向稿件 | 一条横片，投稿标题、简介、标签。投稿时选择制作类型、分区。标签最多 10 个，话题最多 1 个。 | 分别排 **4:3**（如稿件列表）与 **16:9**（如播放页）。例：1440×1080 和 1920×1080。单独设图后核对两个预览。如启用“双比例同步改动”，重查另一个槽位。 |
 | 抖音创作者中心网页，普通视频 | 按原镜头交成片，例如竖版 9:16。分开给标题、作品描述和可选话题。 | “设置封面”有 **竖 3:4**（如个人页、搜索）与 **横 4:3**（如精选频道）两个槽位。该版表单建议竖图至少 960×1280、横图至少 1280×960。可交 1080×1440 和 1440×1080 两张。表单可从一张生成另一张，正式交付时检查生成图是否截字。 |
-| YouTube Shorts | 按[画幅与时长](platforms.md)核对最终 MP4。标题、简介可直接粘贴，相关话题标签便于搜索，`#Shorts` 可省略。 | 桌面 Studio 的已验证账号可到「内容 → Shorts → 编辑作品 → 缩略图 → 上传文件」选择 9:16 JPG 或 PNG。官方推荐 **2160×3840**，最低高度 640，已有合适的 1080×1920 封面可直接复用。账号入口只提供选帧时，给出最终视频中实测可选的时间点。 |
-| Instagram Reels，手机原生 | 9:16 竖片、caption 和可选话题。在 Edit cover 与个人主页预览中检查构图。 | 交 9:16 安全构图，另可备 **420×654** 的相册图。该尺寸帮助页在此次查询时要求登录，将它列为备选，发稿时查看该账号的封面入口。发布功能随入口变化，先看该账号编辑封面和网格预览。3:4、4:5、1:1 中心裁可用作审图样张。专业账号 **Graph API** 单列：封面 JPEG、sRGB、≤8 MB，推荐 9:16。该接口明确说明分享到 Feed 时取中央正方形。 |
-| X，普通视频帖 | 视频加一段帖子正文。普通帖子 280 个加权字符。普通非订阅网页视频上限 140 秒、512 MB。 | 新版 App 编辑器可选帧或自传图。有权限的 Media Studio 也可选帧或上传与成片同比的缩略图，如 1280×720。网页没有封面控件而作者希望开场出现封面时，可另交片头封面版，核对首帧、原声起点及总时长。平台最终展示哪帧，以发布后的预览为准。另附图片会成为帖子媒体。 |
+| 小红书，视频笔记 | 中文成片、笔记标题、正文和话题，标题控制在 20 字以内。 | 视频首帧，标题和主体兼顾列表裁切。 |
+| YouTube Shorts | 英文竖片、标题和简介，`#Shorts` 可省略。按[画幅与时长](platforms.md)核对成片。 | 视频首帧。 |
+| X，普通视频帖 | 视频加一段帖子正文。普通帖子 280 个加权字符。普通非订阅网页视频上限 140 秒、512 MB。 | 视频首帧。 |
 
 ## 依据与适用范围
 
 - [B 站客服对双比例、同步和标签的说明](https://www.bilibili.com/opus/1106096748969852979)
 - [抖音创作服务平台网页投稿](https://creator.douyin.com/creator-micro/content/upload) · [该版官方发布表单的双封面预览组件](https://lf-fe-creator.douyinstatic.com/obj/douyn-creator-scm-cdn/douyin-creator-content-new/micro/static/js/async/6837.80b9895a.js)。组件文件名随发布变化，优先在投稿页重新核对。
+- [小红书创作服务平台](https://creator.xiaohongshu.com/) · [视频笔记的媒体与封面字段](https://agora.xiaohongshu.com/doc/android) · [笔记标题与正文字段](https://miniapp-sandbox.xiaohongshu.com/minitool/doc)
 - [YouTube 桌面缩略图与账号条件](https://support.google.com/youtube/answer/72431?co=GENIE.Platform%3DDesktop&hl=zh-Hans) · [上传视频及受众等字段](https://support.google.com/youtube/answer/57407) · [Shorts 分类](https://support.google.com/youtube/answer/15424877) · [话题标签与搜索](https://support.google.com/youtube/answer/6390658?hl=zh-Hans)
-- [Instagram Help 的 Reels 尺寸页，部分地区需要登录](https://help.instagram.com/1038071743007909) · [Meta 原生 Reels 的 Edit cover 与 Adjust preview](https://business-auth.facebook.com/business/learn/lessons/what-are-fb-ig-reels) · [专业账号接口的 Reels cover photo 规格](https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media)
 - [X Creators 的视频封面编辑器公告](https://x.com/XCreators/status/2123886395911745683) · [普通视频帖规格](https://help.x.com/en/using-x/x-videos) · [Media Studio 账号权限](https://help.x.com/en/using-x/media-studio) · [Media Studio 缩略图](https://help.x.com/en/using-x/media-studio-faqs) · [正文加权长度](https://docs.x.com/fundamentals/counting-characters)
 
 ## 封面排字与返修
@@ -27,7 +27,7 @@
 
 ## 怎么交包
 
-1. 把同一投稿入口的成片、封面和文案放在同一文件夹。YouTube 目录只放 Shorts 成片、竖封面和对应文案。按实际文件核对默认预览与待上传版本一致。
+1. 按上表核对投稿文件夹。每个平台只有一条待上传 MP4 和一份可复制文案，B 站和抖音另有对应槽位的两张图。工作台默认预览这条 MP4。
 2. 多比例封面从干净原帧分别构图，然后重新锚定标题和署名。按列表小图、全屏、主页中心裁分别检查，尤其注意边角署名和主体轮廓。像素画在原生网格排字，优先整数放大。
-3. 读取交付文件的真实宽高、色彩格式和字节数。核对视频编码、时长、声道、首尾与署名。选帧专版应从最终 MP4 解出推荐时刻，核对标题和署名，并验证该覆盖区间前后及原音轨。
+3. 读取交付文件的真实宽高、色彩格式和字节数。核对视频编码、时长、声道、首尾与署名。从成片解出前两帧，核对首帧封面、第二帧与原片的动作以及音画同步。
 4. 索引写清每个文件对应哪个控件、何时需要选帧、哪些设置由作者在发布时作答。分别记录已核对的官方说明、账号界面实际观察和本地成品验证。
